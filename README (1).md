@@ -99,7 +99,7 @@ I have project experience in software development, Artificial Intelligence, Mach
 
 - **Email:** [lakshanganesh007@gmail.com](mailto:lakshanganesh007@gmail.com)
 - **Location:** Coimbatore, Tamil Nadu, India
-- **LinkedIn:** Add your LinkedIn profile URL here
+- **LinkedIn:** (https://www.linkedin.com/in/lakshan-ganesh-4a863332a/?utm_source=chatgpt.com).
 - **LeetCode:** LAKSHANGANESH 227
 
 ---
